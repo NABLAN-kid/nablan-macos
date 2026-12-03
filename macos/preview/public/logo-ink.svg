@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 98" role="img" aria-label="NABLAN">
+  <g fill="none" stroke="#191919" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(117 1) scale(.51)">
+    <path d="M15 10 Q48 16 75 9 Q91 9 86 23 Q74 41 39 69 M18 24 Q27 52 45 83 M44 63 Q47 89 31 151 M3 119 L112 76 M57 102 Q77 133 115 155"/>
+  </g>
+  <text x="143" y="92" fill="#191919" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="1" font-size="39">NABLAN</text>
+</svg>
