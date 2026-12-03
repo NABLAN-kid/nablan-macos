@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="NABLAN">
+  <rect width="512" height="512" fill="#F2EFE6"/>
+  <!-- The upper two strokes from the existing NABLAN mark; no wordmark. -->
+  <g transform="translate(256 256) scale(3.85) translate(-51 -46)" fill="none" stroke="#30373A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 10 Q48 16 75 9 Q91 9 86 23 Q74 41 39 69 M18 24 Q27 52 45 83"/>
+  </g>
+</svg>
